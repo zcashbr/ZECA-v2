@@ -1,7 +1,7 @@
 ---
 
-[Português](https://github.com/Paow4n/ZECA-v2/blob/main/README_PT.md)
-[Español](https://github.com/Paow4n/ZECA-v2/blob/main/README_ES.md)
+[Português](https://github.com/zcashbr/ZECA-v2/blob/main/README_PT.md)
+[Español](https://github.com/zcashbr/ZECA-v2/blob/main/README_ES.md)
 
 # ZECA
 
@@ -60,7 +60,7 @@ If ZECA and zkool run on different machines, put an HTTPS reverse proxy with a t
 ### 2. Install the bot
 
 ```bash
-git clone https://github.com/Paow4n/ZECA-v2.git
+git clone https://github.com/zcashbr/ZECA-v2.git
 cd ZECA-v2
 npm ci        # or "npm install" if there is no package-lock.json yet
 cp sample.env .env
@@ -158,3 +158,6 @@ CONFIRM_DB_RESET=yes node sync_db.js --force
 **Important:** The UFVK is sensitive information from your Zcash wallet. It reveals every incoming transaction, amount and memo, so it is never displayed by the bot and never written to the log. The bot displays a shielded address derived from your UFVK. Any funds transferred to this address go to your wallet, and the memo is displayed by the bot. We strongly recommend setting up a new wallet specifically for the bot and **not using your personal wallet**.
 
 ---
+## License
+
+[MIT](LICENSE). Maintained by [Zcash Brasil](https://github.com/zcashbr).
