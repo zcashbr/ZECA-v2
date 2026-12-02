@@ -57,7 +57,7 @@ Si ZECA y zkool están en máquinas distintas, coloque un proxy inverso HTTPS co
 ### 2. Instale el bot
 
 ```bash
-git clone https://github.com/Paow4n/ZECA-v2.git
+git clone https://github.com/zcashbr/ZECA-v2.git
 cd ZECA-v2
 npm ci        # o "npm install" si aún no existe package-lock.json
 cp sample.env .env
@@ -161,3 +161,6 @@ $env:CONFIRM_DB_RESET="yes"; node sync_db.js --force
 **Importante:** La UFVK es información confidencial de su billetera Zcash. Revela todas las transacciones recibidas, valores y memos, por eso nunca se muestra en el bot ni se escribe en el log. El bot muestra una dirección protegida (*shielded*) derivada de su UFVK. Cualquier valor transferido a esa dirección llegará a su billetera y el memo aparecerá en el bot. Se recomienda configurar una billetera nueva para el bot y **no utilizar su billetera personal**.
 
 ---
+## Licencia
+
+[MIT](LICENSE). Mantenido por [Zcash Brasil](https://github.com/zcashbr).
